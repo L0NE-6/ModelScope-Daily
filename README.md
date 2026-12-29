@@ -6,13 +6,13 @@
 
 **ModelScope 国内版 / 国际版每日签到 + 魔粒任务中心单文件脚本，分开管理令牌、回读魔粒余额与调用额度**
 
-> 当前版本：**v1.0.3**（2026-11-05） · 认证方式：国内版 / 国际版 Token
+> 当前版本：**v1.1.0**（2026-12-29） · 认证方式：国内版 / 国际版 Token
 
 **[简体中文](README.md)** · [English](docs/README.en.md) · [繁體中文](docs/README.zh-Hant.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Português (BR)](docs/README.pt-BR.md)
 
 双站隔离 · 多账号 · 每日签到 · 魔粒余额 · 调用额度 · 青龙 · Actions
 
-<img src="https://img.shields.io/badge/Version-v1.0.3-2ea44f?style=for-the-badge&logo=github" alt="Version v1.0.3" />
+<img src="https://img.shields.io/badge/Version-v1.1.0-2ea44f?style=for-the-badge&logo=github" alt="Version v1.1.0" />
 <img src="https://img.shields.io/github/stars/L0NE-6/ModelScope-Daily?style=for-the-badge&label=Stars&color=FFC75F&logo=github" alt="Stars" />
 <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11" />
 <img src="https://img.shields.io/badge/Qinglong-ready-4EAA25?style=for-the-badge" alt="Qinglong" />
@@ -367,11 +367,11 @@ ModelScope-Daily/
 <a id="release"></a>
 ## 📦 版本与发布
 
-当前标签为 `v1.0.3`。发布前应确认 README、依赖、测试与 Release 资产一致，且不包含任何令牌或运行缓存。
+当前标签为 `v1.1.0`。发布前应确认 README、依赖、测试与 Release 资产一致，且不包含任何令牌或运行缓存。
 
 ### 📦 版本说明
 
-当前发布版为 `v1.0.2`。该版本修复了 `401/403` 混淆和余额字段缺失误显示为 0 的问题。CHANGELOG 记录本轮新增 7 项离线回归、共 11 项测试通过；同时明确说明该轮没有使用真实账号发送真实签到请求。
+当前发布版为 `v1.1.0`：补全魔粒任务中心可自动化任务（点赞、评论、个人简介、主页精选），并保留 `401/403` 区分与余额字段校验。离线测试全部通过。
 
 ---
 

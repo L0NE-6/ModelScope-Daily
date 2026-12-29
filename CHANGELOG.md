@@ -1,5 +1,12 @@
 # 更新日志
 
+## v1.1.0（2026-12-29）
+
+- 任务中心补全：按 `/openapi/v1/magicubes/earn/rules` 的剩余次数自动完成 `interaction_like`（最多 10 次/日）、`interaction_comment`、`infocomplement_profile_experience`、`infocomplement_profile_banner`，并汇总任务魔粒。
+- 任务中心可通过 `MODELSCOPE_TASKS=0` 关闭；点赞/评论间隔由 `MODELSCOPE_TASK_DELAY_MS` 控制。
+- 需人工/外部条件的任务（邮箱验证码、绑定阿里云、邀请注册、影响力、AIGC 发布）跳过并记录原因。
+- 新增离线测试覆盖任务中心规则解析、执行与跳过逻辑。
+
 ## v1.0.2（2026-10-27）
 
 - 修复：HTTP `401` 与 `403` 分开判定。`401` 表示令牌失效或站点不匹配；`403` 是魔搭风控拦截，不再被当成登录失效。
